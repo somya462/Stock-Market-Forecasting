@@ -26,5 +26,5 @@ A machine learning web application that predicts future stock prices using a **L
 
 **1. Clone the repository**
 ```bash
-git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
-cd your-repo-name/stock-forecast
+git clone [https://github.com/somya462/Stock-Market-Forecasting.git](https://github.com/somya462/Stock-Market-Forecasting.git)
+cd Stock-Market-Forecasting/stock-forecast
